@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Plan Builder — SwimFit Pro</title>
+  <meta name="description" content="Create a personalized training plan based on your stroke, level, and goals." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <div class="brand">SwimFit Pro</div>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="exercises.html">Exercises</a></li>
+        <li><a href="planner.html" class="active">Planner</a></li>
+      </ul>
+      <a class="cta" href="planner.html">Build My Plan</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="planner" class="section container">
+      <h2>Plan Builder</h2>
+      <p class="section-desc">Generate a personalized weekly training plan based on your stroke preference, skill level, primary goal, and training frequency.</p>
+      <form id="planForm" class="plan-form" autocomplete="off">
+        <div class="form-row">
+          <label for="planStroke">Stroke</label>
+          <select id="planStroke">
+            <option value="freestyle">Freestyle</option>
+            <option value="backstroke">Backstroke</option>
+            <option value="breaststroke">Breaststroke</option>
+            <option value="butterfly">Butterfly</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="planLevel">Level</label>
+          <select id="planLevel">
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="planGoal">Primary Goal</label>
+          <select id="planGoal">
+            <option value="speed">Speed</option>
+            <option value="endurance">Endurance</option>
+            <option value="power">Power</option>
+            <option value="mobility">Mobility</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="planDays">Days / week</label>
+          <input id="planDays" type="number" min="2" max="6" value="3" />
+        </div>
+        <button type="submit" class="btn primary">Generate Plan</button>
+      </form>
+      <div id="planOutput" class="plan-output" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="brand">SwimFit Pro</div>
+      <p>Train smarter. Swim faster. Stay healthy.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
